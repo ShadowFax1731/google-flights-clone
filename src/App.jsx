@@ -1,7 +1,10 @@
+import Header from "./components/Header";
+import Input from "./components/Input";
 function App() {
     return (
         <>
-            <h1>Google Flights</h1>
+            <Header />
+            <Input />
         </>
     );
 }
