@@ -5,7 +5,7 @@ const Header = () => {
         <div className="max-w-[1280px] mt-0 mx-auto mb-[40px] position-relative overflow-hidden">
             <div className="">
                 <HeaderSVG />
-                <div className="text-5xl text-center text-black">Flights</div>
+                <div className="text-5xl text-center text-white">Flights</div>
             </div>
         </div>
     );
